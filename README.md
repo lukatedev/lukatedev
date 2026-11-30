@@ -10,7 +10,7 @@ Linux · desktop interfaces · developer tooling
 
 </div>
 
-## About me
+## About me.
 
 Student building desktop experiences and developer tools on Linux, learning in public. I like clean interfaces, small tools that do one thing well, and shipping work that other people can install and run.
 
