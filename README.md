@@ -1,69 +1,60 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=25&duration=3200&pause=1000&color=8BA9C7&center=true&vCenter=true&width=650&height=55&lines=hey%2C+I'm+Lukate;Student+learning+in+public;QML+%C2%B7+Rust+%C2%B7+Python" alt="Animated introduction" />
+<img src="assets/profile-banner.svg" width="100%" alt="Lukate — Linux, native software and open source" />
 
-Linux · desktop interfaces · developer tooling
+<sub>Student & developer · Colombia · Learning in public</sub>
 
-<a href="https://github.com/lukatedev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-8BA9C7?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=0d1117" alt="Repositories" /></a>
-<img src="https://img.shields.io/github/followers/lukatedev?style=for-the-badge&label=Followers&color=8BA9C7&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/github/stars/lukatedev?style=for-the-badge&label=Stars&color=8BA9C7&labelColor=0d1117" alt="Stars" />
+[Repositories](https://github.com/lukatedev?tab=repositories) · [Activity](https://github.com/lukatedev?tab=overview)
 
 </div>
 
-## About me.
+## About
 
-Student building desktop experiences and developer tools on Linux, learning in public. I like clean interfaces, small tools that do one thing well, and shipping work that other people can install and run.
+I build desktop experiences and developer tools on Linux. I'm interested in native interfaces, extensible software and making everyday workflows simpler.
 
-- 🖥️ **Desktop:** Linux · Wayland · Niri · Quickshell · QML / Qt
-- ⚙️ **Tooling:** Rust · Python · Bash · Git · GitHub Actions
-- 🧩 **Interested in:** shell customization, extension ecosystems, native UIs, CLI + GUI apps that share one core
-
-## Currently
-
-- 🔨 Building **iNiR Hub**: widgets, themes and community extensions for the iNiR shell.
-- 📚 Learning: deeper QML (custom components, performance), idiomatic Rust, and Python tooling.
+Currently exploring the iNiR ecosystem, Rust applications and tools that work equally well from a terminal or a graphical interface.
 
 ## Toolbox
 
-<div align="center">
+**Languages & scripting**
 
-<img src="https://skillicons.dev/icons?i=linux,rust,python,qt,bash,git,github,githubactions&theme=dark" alt="Linux, Rust, Python, Qt, Bash, Git, GitHub and GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=rust,go,python,bash&theme=dark" height="45" alt="Rust, Go, Python, Bash" />
 
-<br />
+`QML` · `SourcePawn` · `TOML`
 
-<img src="https://img.shields.io/badge/QML-161b22?style=for-the-badge&logo=qt&logoColor=8BA9C7" alt="QML" />
-<img src="https://img.shields.io/badge/Slint-161b22?style=for-the-badge" alt="Slint" />
-<img src="https://img.shields.io/badge/Wayland-161b22?style=for-the-badge&logo=wayland&logoColor=8BA9C7" alt="Wayland" />
-<img src="https://img.shields.io/badge/Niri-161b22?style=for-the-badge" alt="Niri" />
-<img src="https://img.shields.io/badge/Quickshell-161b22?style=for-the-badge" alt="Quickshell" />
+**Desktop & interfaces**
 
-</div>
+<img src="https://skillicons.dev/icons?i=linux,qt&theme=dark" height="45" alt="Linux and Qt" />
+
+`Quickshell` · `Niri` · `Wayland` · `Slint` · `egui`
+
+**Development**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" height="45" alt="Git, GitHub and GitHub Actions" />
 
 ## Selected projects
 
-| Project | Stack | What it is |
-|---|---|---|
-| [**iNiR Hub**](https://github.com/lukatedev/inir-hub) | QML | Widgets, themes and community extensions for the iNiR shell. |
-| [**CSGO-Server**](https://github.com/lukatedev/CSGO-Server) | Rust · Slint | Host a CS:GO Legacy dedicated server on Linux, with a desktop app and a CLI. |
-## How I work
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/lukatedev/inir-hub"><img src="assets/inir-hub.svg" width="100%" alt="iNiR Hub — Community extensions for iNiR" /></a></td>
+<td width="50%"><a href="https://github.com/lukatedev/CSGO-Server"><img src="assets/csgo-server.svg" width="100%" alt="CS:GO Server — Native dedicated server manager" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/lukatedev/CSGO-Hub"><img src="assets/csgo-hub.svg" width="100%" alt="CS:GO Hub — Game modes, plugins and packs" /></a></td>
+<td width="50%"><a href="https://github.com/lukatedev/iNiR"><img src="assets/inir.svg" width="100%" alt="iNiR — Linux desktop shell ecosystem" /></a></td>
+</tr>
+</table>
 
-- **Small, frequent commits**: one topic per commit, short messages.
-- **Learn by building**: every tool starts as something I actually need.
-- **Open by default**: code, notes and mistakes in public when possible.
+<sub>Selected projects and open-source repositories I work with. See each repository for authorship and upstream credits.</sub>
 
-## Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=lukatedev&hide_border=true&background=0D1117&ring=8BA9C7&fire=8BA9C7&currStreakLabel=8BA9C7&sideLabels=c9d1d9&dates=9CA3AF&sideNums=c9d1d9&currStreakNum=c9d1d9" alt="Contribution streak" />
-
-</div>
-
-## Contribution activity
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lukatedev&bg_color=0d1117&color=c9d1d9&line=8BA9C7&point=c9d1d9&area=true&area_color=8BA9C7&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-stats.vercel.app/api?username=lukatedev&amp;show_icons=true&amp;hide_border=true&amp;bg_color=17252e&amp;title_color=aabbd9&amp;text_color=bdcbd8&amp;icon_color=8bafba" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukatedev&amp;layout=compact&amp;hide_border=true&amp;bg_color=17252e&amp;title_color=aabbd9&amp;text_color=bdcbd8&amp;langs_count=8" width="45%" alt="Public repository language statistics" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lukatedev&amp;bg_color=17252e&amp;color=bdcbd8&amp;line=8bafba&amp;point=aabbd9&amp;area=true&amp;area_color=8bafba&amp;hide_border=true" width="100%" alt="Contribution activity graph" />
 
 <sub>Keep building. Keep learning.</sub>
 
