@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Lukate — Linux, native software and open source" />
-
-<sub>Student & developer · Colombia · Learning in public</sub>
+<img src="assets/profile-banner-pastel.svg" width="100%" alt="Lukate — Linux, native software and open source" />
 
 [Repositories](https://github.com/lukatedev?tab=repositories) · [Activity](https://github.com/lukatedev?tab=overview)
 
@@ -18,7 +16,7 @@ Currently exploring the iNiR ecosystem, Rust applications and tools that work eq
 
 **Languages & scripting**
 
-<img src="https://skillicons.dev/icons?i=rust,go,python,typescript,javascript,html,css,bash&theme=dark" height="45" alt="Rust, Go, Python, Bash" />
+<img src="https://skillicons.dev/icons?i=rust,go,python,typescript,javascript,html,css,bash&theme=dark" height="45" alt="Rust, Go, Python, TypeScript, JavaScript, HTML, CSS and Bash" />
 
 `QML` · `SourcePawn` · `TOML`
 
@@ -36,12 +34,12 @@ Currently exploring the iNiR ecosystem, Rust applications and tools that work eq
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/lukatedev/inir-hub"><img src="assets/inir-hub.svg" width="100%" alt="iNiR Hub — Community extensions for iNiR" /></a></td>
-<td width="50%"><a href="https://github.com/lukatedev/CSGO-Server"><img src="assets/csgo-server.svg" width="100%" alt="CS:GO Server — Native dedicated server manager" /></a></td>
+<td width="50%"><a href="https://github.com/lukatedev/inir-hub"><img src="assets/inir-hub-pastel.svg" width="100%" alt="iNiR Hub — Community extensions for iNiR" /></a></td>
+<td width="50%"><a href="https://github.com/lukatedev/CSGO-Server"><img src="assets/csgo-server-pastel.svg" width="100%" alt="CS:GO Server — Native dedicated server manager" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/lukatedev/CSGO-Hub"><img src="assets/csgo-hub.svg" width="100%" alt="CS:GO Hub — Game modes, plugins and packs" /></a></td>
-<td width="50%"><a href="https://github.com/lukatedev/iNiR"><img src="assets/inir.svg" width="100%" alt="iNiR — Linux desktop shell ecosystem" /></a></td>
+<td width="50%"><a href="https://github.com/lukatedev/CSGO-Hub"><img src="assets/csgo-hub-pastel.svg" width="100%" alt="CS:GO Hub — Game modes, plugins and packs" /></a></td>
+<td width="50%"><a href="https://github.com/lukatedev/iNiR"><img src="assets/inir-pastel.svg" width="100%" alt="iNiR — Linux desktop shell ecosystem" /></a></td>
 </tr>
 </table>
 
