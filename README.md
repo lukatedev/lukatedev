@@ -1,53 +1,40 @@
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="lukatedev: desktop apps and tools for Linux">
+</picture>
+</p>
 
-<img src="assets/profile-banner-pastel.svg" width="100%" alt="Lukate — Linux, native software and open source" />
+I'm Lukate, a student and developer in Colombia. I build desktop apps and command line tools for Linux, mostly in Rust.
 
-[Repositories](https://github.com/lukatedev?tab=repositories) · [Activity](https://github.com/lukatedev?tab=overview)
+## FileForge Reforged
 
-</div>
+<a href="https://github.com/lukatedev/fileforge-reforged"><img src="assets/fileforge.png" width="100%" alt="The FileForge Reforged window listing caches and leftover files, each with its safety level and size"></a>
 
-## About
+Finds what is left over on a computer and cleans only what you confirm. Everything it plans to do is shown first, and personal files wait 30 days in quarantine before they are gone.
 
-I build desktop experiences and developer tools on Linux. I'm interested in native interfaces, extensible software and making everyday workflows simpler.
+It has a desktop app and a command line tool, and runs on Linux, Windows and macOS.
 
-Currently exploring the iNiR ecosystem, Rust applications and tools that work equally well from a terminal or a graphical interface.
+[Download the latest version](https://github.com/lukatedev/fileforge-reforged/releases/latest) · [Read the code](https://github.com/lukatedev/fileforge-reforged)
 
-## Toolbox
+## Other projects
 
-**Languages & scripting**
+<p>
+<a href="https://github.com/lukatedev/CSGO-Server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/csgo-server-dark.svg"><img src="assets/csgo-server-light.svg" width="370" alt="CS:GO Server: host and manage a game server"></picture></a>
+<a href="https://github.com/snowarch/inir-hub/tree/main/components/media-corner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media-corner-dark.svg"><img src="assets/media-corner-light.svg" width="370" alt="Media Corner: anime, films and series on iNiR"></picture></a>
+</p>
 
-<img src="https://skillicons.dev/icons?i=rust,go,python,typescript,javascript,html,css,bash&theme=dark" height="45" alt="Rust, Go, Python, TypeScript, JavaScript, HTML, CSS and Bash" />
+- **[CS:GO Legacy Server](https://github.com/lukatedev/CSGO-Server):** a Linux app and command line tool to host a dedicated server and play with friends against bots. Rust, Go and Slint.
+- **[CSGO-Hub](https://github.com/lukatedev/CSGO-Hub):** the 46 game modes, plus the plugins and packs, for that server. SourcePawn and TOML.
+- **[Media Corner](https://github.com/snowarch/inir-hub/tree/main/components/media-corner):** browse anime, films and series from the desktop. My extension for [iNiR](https://github.com/snowarch/iNiR), the shell by snowarch. QML.
 
-`QML` · `SourcePawn` · `TOML`
+## What I work with
 
-**Desktop & interfaces**
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="420" alt="">
+</picture>
+</p>
 
-<img src="https://skillicons.dev/icons?i=linux,qt&theme=dark" height="45" alt="Linux and Qt" />
-
-`Quickshell` · `Niri` · `Wayland` · `Slint` · `egui`
-
-**Development**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" height="45" alt="Git, GitHub and GitHub Actions" />
-
-## Selected projects
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/lukatedev/inir-hub"><img src="assets/inir-hub-pastel.svg" width="100%" alt="iNiR Hub — Community extensions for iNiR" /></a></td>
-<td width="50%"><a href="https://github.com/lukatedev/CSGO-Server"><img src="assets/csgo-server-pastel.svg" width="100%" alt="CS:GO Server — Native dedicated server manager" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/lukatedev/CSGO-Hub"><img src="assets/csgo-hub-pastel.svg" width="100%" alt="CS:GO Hub — Game modes, plugins and packs" /></a></td>
-</tr>
-</table>
-
-<sub>Selected projects and open-source repositories I work with. See each repository for authorship and upstream credits.</sub>
-
-## Contribution activity
-
-[View my contribution calendar on GitHub](https://github.com/lukatedev#year-list)
-
-<!-- stats:start -->
-<img src="assets/contributions.svg" width="100%" alt="GitHub contribution summary and calendar" />
-<!-- stats:end -->
+Rust, Go, TypeScript and Python, with Tauri, Svelte, Slint and Qt for the interface. Also QML and Quickshell, SourcePawn and Bash.
