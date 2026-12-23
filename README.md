@@ -39,7 +39,6 @@ Currently exploring the iNiR ecosystem, Rust applications and tools that work eq
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/lukatedev/CSGO-Hub"><img src="assets/csgo-hub-pastel.svg" width="100%" alt="CS:GO Hub — Game modes, plugins and packs" /></a></td>
-<td width="50%"><a href="https://github.com/lukatedev/iNiR"><img src="assets/inir-pastel.svg" width="100%" alt="iNiR — Linux desktop shell ecosystem" /></a></td>
 </tr>
 </table>
 
